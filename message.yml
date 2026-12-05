@@ -1,0 +1,7 @@
+---
+- name: Print a simple message
+  hosts: localhost
+  tasks:
+    - name: Print Hello Message
+      debug:
+        msg: "Hello World! Welcome to Ansible."
