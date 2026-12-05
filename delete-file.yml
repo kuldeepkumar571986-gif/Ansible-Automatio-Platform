@@ -1,0 +1,8 @@
+---
+- name: Delete a file in ansible
+  hosts: linux
+  tasks:
+    - name: How to delete a file in ansible
+      file:
+       path: /tmp/ansible.sh
+       state: absent

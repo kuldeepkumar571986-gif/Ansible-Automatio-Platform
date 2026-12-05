@@ -1,0 +1,8 @@
+---
+- name: Create a file in ansible
+  hosts: linux
+  tasks:
+    - name: How to create a file in ansible
+      file:
+       path: /tmp/ansible.sh
+       state: touch

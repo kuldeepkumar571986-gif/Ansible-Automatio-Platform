@@ -1,0 +1,8 @@
+---
+- name: Copy a file in ansible
+  hosts: linux
+  tasks:
+    - name: Copy a file
+      ansible.builtin.copy:      
+        src: /etc/ansible/playbooks/create-file.yml
+        dest: /tmp
