@@ -1,6 +1,6 @@
 ---
 - name: Copy a file in ansible
-  hosts: linux
+  hosts: 192.168.138.136
   tasks:
     - name: Copy a file
       ansible.builtin.copy:      
