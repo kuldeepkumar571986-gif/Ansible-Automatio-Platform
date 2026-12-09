@@ -1,8 +1,8 @@
 ---
 - name: Create a file in ansible
-  hosts: linux
+  hosts: 192.168.138.136
   tasks:
     - name: How to create a file in ansible
       file:
-       path: /tmp/ansible.sh
+       path: /tmp/test.txt
        state: touch
